@@ -1,0 +1,99 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+header{
+    background-image: url("images/college.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 250px;
+    
+}
+
+h1 {
+    color:#000000;
+    text-shadow: 2px 2px 4px gray;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    padding-top: 5px;
+    border: 1px solid rgba(0, 0, 0, 0.705);
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px gray;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    background-color: #164e9b;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+#about {
+    background-color: #eaf3ff;
+    padding: 30px;
+    text-align: center;
+}
+
+#about h2 {
+    color: #164e9b;
+    font-size: 25px;
+    font-family: Arial, sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+#about p {
+    color: #333333;
+    font-size: 18px;
+    line-height: 1.8;
+    font-style: italic;
+}
+
+#courses {
+    background-color: #f2f2f2;
+    padding: 30px;
+    text-align: center;
+}
+
+#courses h2 {
+    color: #164e9b;
+    font-size: 25px;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 2px gray;
+}
+
+#courses p {
+    color: #222222;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+footer {
+    background-color: #164e9b;
+    padding: 20px;
+    text-align: center;
+}
+
+footer p {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
